@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" alt="Amrou Ben Lamine. Embedded, IIoT and industrial automation." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg" />
+  <img src="banner-light.svg" alt="Amrou Ben Lamine. Embedded, IIoT and industrial automation." width="100%" />
 </picture>
 
 <p align="center">
